@@ -3,8 +3,9 @@ config.local.php
 *.log
 .DS_Store
 Thumbs.db
-vendor/
+/vendor/
 media/*/*
+!media/*/.gitkeep
 !media/*/demo-*
 !media/*/null-user.svg
 !media/*/default-logo.svg
