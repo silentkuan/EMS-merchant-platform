@@ -1,0 +1,9 @@
+{
+    "name": "ems/merchant-platform",
+    "description": "Multi-merchant shop system (student project)",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "mpdf/mpdf": "^8.2"
+    }
+}

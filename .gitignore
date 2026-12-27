@@ -1,0 +1,10 @@
+config.local.php
+.env
+*.log
+.DS_Store
+Thumbs.db
+vendor/
+media/*/*
+!media/*/demo-*
+!media/*/null-user.svg
+!media/*/default-logo.svg
